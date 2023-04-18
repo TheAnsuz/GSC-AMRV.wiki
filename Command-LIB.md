@@ -88,5 +88,9 @@ Removing commands is not recommended but you can do so by using the function `de
 
 * **<command>** is directly the command structure, not the label, this is to avoid deletion of commands implemented by other scripts.
  
-### Download
+### Extra information
 In case you missed it, you can download the library from [here](https://github.com/TheAnsuz/GSC-AMRV/blob/main/amrv/_command_lib.gsc).
+
+This library comes with built in messages so if a command does not pass the validation (if exists) a **You don't have permission to execute this command** message will appear.  
+If a command does not exist a **Unknown command** message will appear.  
+If the developer of any command didn't implement a help message, then **No help provided from the developer** will be shown.
