@@ -1,4 +1,4 @@
-Here you can understand how to use the library for your own scripts, this library allows the developer to create their own custom chat commands by just calling one method, as an overview, you can create your own commands by simply doing something like the next example:
+Here you can understand how to use the library for your own scripts, this library allows the developer to create their own custom chat commands by just calling one function, as an overview, you can create your own commands by simply doing something like the next example:
 
 ### Example
 
@@ -35,14 +35,14 @@ This command will allow the player to use `/hello` to execute the command and pr
 Now let's start with a guide on how to use the library for your own development, It's quite simple I promise.
 
 ### Implementing the library
-Although you can place the library wherever you want inside the storage, I'd recommend you to place it inside **scripts\amrv\** as is where any APIs or script might search and it wont disturb to your **zm** or **mp** folders, in fact, you can use for both multiplayer and zombies scripts.
+Although you can place the library wherever you want inside the storage, I'd recommend you to place it inside `scripts\amrv\` as is where any APIs or script might search and it wont disturb to your **zm** or **mp** folders, in fact, you can use for both multiplayer and zombies scripts.
 
 If you followed my recomendation, to be able to use the library you would then just add this line of code and it will work perfectly.
 `#include scripts\amrv\_command_lib;`
 If you placed it somewhere else, then the path should point towards the location of the file, being the root folder the storage of the game.
 
 ### Declaring commands
-I'd recommend you to declare the commands inside the `init()` method but as the checking is dynamic you should be able to register the commands anywhere on the code. However, as a very important notice, keep in mind that no resources from the script are loaded until a command is declared, meaning that any call to a method to retrieve information from the script will result on a **undefined** variable or even a **exception**.
+I'd recommend you to declare the commands inside the `init()` function but as the checking is dynamic you should be able to register the commands anywhere on the code. However, as a very important notice, keep in mind that no resources from the script are loaded until a command is declared, meaning that any call to a function to retrieve information from the script will result on a **undefined** variable or even a **exception**.
 
 Having said that, declaring a command is pretty simple, the syntax is the next `setCommand(<command_label>,::<calling_function>[,::<validation_function>])`.
 
