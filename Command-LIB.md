@@ -66,4 +66,4 @@ Removing commands is not recommended but you can do so by using the function `de
 * **<command>** is directly the command structure, not the label, this is to avoid deletion of commands implemented by other scripts.
  
 ### Download
-In case you missed it, you can download the library from [here](https://github.com/TheAnsuz/GSC-AMRV/blob/main/amrv/_command_lib.gsc):
+In case you missed it, you can download the library from [here](https://github.com/TheAnsuz/GSC-AMRV/blob/main/amrv/_command_lib.gsc).
