@@ -1,7 +1,7 @@
 Here you can understand how to use the library for your own scripts, this library allows the developer to create their own custom chat commands by just calling one function, as an overview, you can create your own commands by simply doing something like the next example:
 
 ### Example
-
+You can view and implementation of the library at [admin_commands.gsc](https://github.com/TheAnsuz/GSC-AMRV/blob/main/zm/admin_commands.gsc).
 ```cpp
 init() {
   setCommand("hello",::command_helloWorld);
