@@ -10,5 +10,6 @@ _These scripts are meant to do nothing by themselves but to handle operations so
 **Command LIB**
 A library that by itself allows for an easier implementation of the chat commands.
 [Download](https://github.com/TheAnsuz/GSC-AMRV/blob/main/amrv/_command_lib.gsc)
+
 [Documentation](https://github.com/TheAnsuz/GSC-AMRV/wiki/Command-LIB)
 
