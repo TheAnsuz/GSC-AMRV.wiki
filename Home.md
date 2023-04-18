@@ -1,8 +1,7 @@
 Welcome to the wiki on how to use different scripts and libraries developed as GSC-AMRV proyects.
 Friendly reminder, this is a hobby and even if I enjoy developing stuff I still have a bussy day and a schedule to follow.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+The projects developed in this repository use [semantic versioning](https://semver.org/spec/v2.0.0.html) to form the version naming and any further change will be formed as [keep a changelog](https://keepachangelog.com/en/1.0.0/) recommends.
 
 ***
 
