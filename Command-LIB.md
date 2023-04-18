@@ -52,7 +52,28 @@ Having said that, declaring a command is pretty simple, the syntax is the next `
 
 If you expect your command to be resource-consuming or just want to make sure it gets executed on its own thread no matter what, you can call `setThreadedCommand(<command_label>,::<calling_function>[,::<validation_function>])` it has the same parameters as the `setCommand` function.
 
-### Adding the player to use the commands
+### Implementing the command
+I recommend you to prefix any function that is called by a command with the prefix `command_` but you can name the functions however you want.
+
+After you register your own command I'm pretty sure you would like to implement it's functionallity, to do so you need to create a function called the same as the `<calling_function>` you specified on the command, something like this.
+
+```cpp
+calling_function(player, args) {
+  player // this is the player that executed the command in-game
+  args // this is an array of strings containing each of the subsecuent words the player used among the command
+}
+```
+For a better visualization:
+
+![image](https://user-images.githubusercontent.com/84103225/232867489-bd66f685-ebdf-4792-a9ff-59e2a433cbf9.png)
+
+If you type that command ingame and you have declared it, the `player` would then be you of course and the `args` would then be:
+* **arg[0]** = param1
+* **arg[1]** = param2
+
+Same goes for any function you declare to be the validation for a command.
+
+### Aiding the player to use the commands
 The library has a built-in command that allows the player to use `/help` to get information about a desired command, you can add some information to show when they request help for your command insted of the default `No information provided by the developer` message, to do so its really simple.
 
 Calling `setCommandHelp(<command_label>,<help_message>);` will cause any subsecuent calls to the `/help <command_label>` to show that message on the chat.
@@ -60,7 +81,9 @@ Calling `setCommandHelp(<command_label>,<help_message>);` will cause any subsecu
 * **<command_label>** is the label (string) of the command.
 * **<help_message>** is the message (string) that will be displayed as the help for that command.
 
-### Removing commands WIP
+Sadly, command help does not support adding multiple lines, so avoid unnecesary information when possible.
+
+### Removing commands
 Removing commands is not recommended but you can do so by using the function `deleteCommand(<command>)`. You really should try to avoid deleting commands, if you want to execute a conditional command then you should use the __validation function__ that commands allow.
 
 * **<command>** is directly the command structure, not the label, this is to avoid deletion of commands implemented by other scripts.
