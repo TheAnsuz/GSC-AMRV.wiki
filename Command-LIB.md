@@ -24,9 +24,8 @@ command_helloWorld(player, args) {
 }
 
 command_helloWorld_condition(player, args) {
-  if (IsAlive(player)) {
-    player iPrintLn("Hello world!");
-  }
+  // The command above will only be executed if this condition is met (should return true or false)
+  return IsAlive(player);
 }
 ```
 This command will allow the player to use `/hello` to execute the command and print _Hello world!_ for themselves.
