@@ -11,7 +11,7 @@ command_helloWorld(player, args) {
   player iPrintLn("Hello world!");
 }
 ```
-This command will allow the player to use `/hello` to execute the command and print _Hello world!_ for themselves, but only if they are alive.
+This command will allow the player to use `/hello` to execute the command and print _Hello world!_ for themselves.
 
 Or you could even specify a condition for the command to be executed
 ```cpp
@@ -28,7 +28,7 @@ command_helloWorld_condition(player, args) {
   return IsAlive(player);
 }
 ```
-This command will allow the player to use `/hello` to execute the command and print _Hello world!_ for themselves.
+This command will allow the player to use `/hello` to execute the command and print _Hello world!_ for themselves, **but only if they are alive**.
 
 ## In-depth Guide
 Now let's start with a guide on how to use the library for your own development, It's quite simple I promise.
