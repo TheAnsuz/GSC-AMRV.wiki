@@ -40,6 +40,10 @@ If you followed my recomendation, to be able to use the library you would then j
 `#include scripts\amrv\_command_lib;`
 If you placed it somewhere else, then the path should point towards the location of the file, being the root folder the storage of the game.
 
+```cpp
+#include scripts\amrv\_command_lib;
+```
+
 ### Declaring commands
 I'd recommend you to declare the commands inside the `init()` function but as the checking is dynamic you should be able to register the commands anywhere on the code. However, as a very important notice, keep in mind that no resources from the script are loaded until a command is declared, meaning that any call to a function to retrieve information from the script will result on a **undefined** variable or even a **exception**.
 
@@ -50,6 +54,19 @@ Having said that, declaring a command is pretty simple, the syntax is the next `
 * [_Optional_] **<validation_function>** is a function that will be executed before the command and will act as a check to see if the command should be executed, this can implement a permission validation, conditional command or even include the command itself even if it's bad practise.
 
 If you expect your command to be resource-consuming or just want to make sure it gets executed on its own thread no matter what, you can call `setThreadedCommand(<command_label>,::<calling_function>[,::<validation_function>])` it has the same parameters as the `setCommand` function.
+
+```cpp
+#include scripts\amrv\_command_lib;
+
+init() {
+  setCommand("command",::command_execution);
+  // Multiple command declarations may use the same command requirement, this is useful
+  // If you plan to make a system so you need certain rank to use some commands
+  // And other rank to use other commands
+  setCommand("conditional_command",::command_execution,::command_requirement);
+  setThreadedCommand("threaded_command",::command_execution3);
+}
+```
 
 ### Implementing the command
 I recommend you to prefix any function that is called by a command with the prefix `command_` but you can name the functions however you want.
